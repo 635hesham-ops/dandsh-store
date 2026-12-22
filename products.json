@@ -1,0 +1,91 @@
+[
+  {
+    "id": "navy",
+    "brand": "LOUIS VUITTON",
+    "name": "الجاكيت الكحلي المنقوش",
+    "price": 5900,
+    "sizes": [
+      "L"
+    ],
+    "color": "كحلي"
+  },
+  {
+    "id": "dg",
+    "brand": "DOLCE & GABBANA",
+    "name": "جاكيت أسود ورمادي",
+    "price": 7450,
+    "sizes": [
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "color": "أسود ورمادي"
+  },
+  {
+    "id": "balmain_geo",
+    "brand": "BALMAIN",
+    "name": "جاكيت بالمين هندسي",
+    "price": 5900,
+    "sizes": [
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "color": "أسود وأبيض"
+  },
+  {
+    "id": "lv_beige",
+    "brand": "LOUIS VUITTON",
+    "name": "جاكيت أوف وايت وبني",
+    "price": 7450,
+    "sizes": [
+      "L"
+    ],
+    "color": "أوف وايت وبني"
+  },
+  {
+    "id": "balmain_crest",
+    "brand": "BALMAIN",
+    "name": "جاكيت بالمين بشعار PB",
+    "price": 5900,
+    "sizes": [
+      "L"
+    ],
+    "color": "أسود وأبيض"
+  },
+  {
+    "id": "lv_cream",
+    "brand": "LOUIS VUITTON",
+    "name": "جاكيت أوف وايت",
+    "price": 5450,
+    "sizes": [
+      "M",
+      "XL"
+    ],
+    "color": "أوف وايت"
+  },
+  {
+    "id": "lv_black",
+    "brand": "LOUIS VUITTON",
+    "name": "جاكيت أسود بجيوب جلد",
+    "price": 5450,
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "color": "أسود"
+  },
+  {
+    "id": "lv_brown",
+    "brand": "LOUIS VUITTON",
+    "name": "جاكيت كاروهات بني",
+    "price": 7450,
+    "sizes": [
+      "M",
+      "XL"
+    ],
+    "color": "بني وكحلي وأوف وايت"
+  }
+]
