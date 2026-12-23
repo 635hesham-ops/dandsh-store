@@ -1,0 +1,22 @@
+ملفات ربط صفحة إدارة المخزون في متجر DANDSH
+
+المحتويات:
+- api/inventory.js
+- api/admin/login.js
+- api/admin/logout.js
+- api/admin/inventory.js
+- lib/db.js
+- lib/admin-auth.js
+
+طريقة الإضافة:
+1) فك ضغط الملف على الكمبيوتر.
+2) افتح مستودع GitHub: https://github.com/635hesham-ops/dandsh-store
+3) اضغط Add file ثم Upload files.
+4) ارفع المجلدين api و lib بمحتوياتهما مع الحفاظ على نفس ترتيب المجلدات.
+5) اكتب رسالة Commit: Add DANDSH admin API ثم اضغط Commit changes.
+
+مهم:
+- لا تعدّل index.html أو products.json أو vercel.json.
+- لا تكتب كلمة سر الإدارة في أي ملف.
+- المشروع يحتاج متغيري Vercel الموجودين مسبقًا: DATABASE_URL (أو POSTGRES_URL) و DANDSH_ADMIN_PASSWORD.
+- بعد رفع الملفات، انتظر انتهاء نشر Vercel قبل اختبار صفحة /admin.
